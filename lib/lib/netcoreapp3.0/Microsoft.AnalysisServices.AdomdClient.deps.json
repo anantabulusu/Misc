@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v3.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v3.0": {
+      "Microsoft.AnalysisServices.AdomdClient/1.0.0": {
+        "dependencies": {
+          "Microsoft.AnalysisServices.Runtime.Core": "1.0.0",
+          "Microsoft.AnalysisServices.Runtime.Windows": "1.0.0",
+          "Microsoft.Identity.Client": "4.43.0"
+        },
+        "runtime": {
+          "Microsoft.AnalysisServices.AdomdClient.dll": {}
+        }
+      },
+      "Microsoft.Identity.Client/4.43.0": {}
+    }
+  },
+  "libraries": {
+    "Microsoft.AnalysisServices.AdomdClient/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Identity.Client/4.43.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uaUMZB3Ywi7IPVvgRZOQotlYhD8sA4wtZESkA0qF9SYAifr1RzJyaGTFtfbAyZ/J5kGUhRklrCJIRpd0MaihKQ==",
+      "path": "microsoft.identity.client/4.43.0",
+      "hashPath": "microsoft.identity.client.4.43.0.nupkg.sha512"
+    }
+  }
+}

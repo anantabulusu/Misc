@@ -1,0 +1,10 @@
+# Sensitive configuration files
+config.json
+*.secret
+
+# PowerShell logs
+*.log
+
+# Windows files
+Thumbs.db
+desktop.ini
